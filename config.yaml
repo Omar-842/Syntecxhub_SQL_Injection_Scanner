@@ -1,0 +1,18 @@
+# ---- Scope & safety ----
+target: "http://localhost"          # allowed target only
+max_pages: 25                             # crawl limit
+concurrency: 5                            # parallel workers
+rate_limit_rps: 5                         # requests per second (global)
+timeout: 10
+seed: 1337
+
+# ---- Session / auth (DVWA) ----
+cookies:
+  PHPSESSID: "rii29mp20gli6rb8130jpusga2"
+  security: "low"                         # DVWA security level
+
+# ---- Output ----
+out_dir: "reports"
+log_file: "reports/scan.log"
+report_json: "reports/findings.json"
+report_html: "reports/findings.html"
